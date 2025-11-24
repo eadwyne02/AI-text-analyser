@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ai Text Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="card">
+    <h2>Ai Text Detector</h2>
+    <h5>Paste your text to detect AI text generated patterns</h5>
+        <div class="input-section">
+            <textarea name="text" id="text-area" placeholder="Paste your text here..." spellcheck="false"></textarea>
+            <div class="analyze-clear-btn">
+                <button id="analyze-btn">Analyze Text</button>
+                <button id="clear-btn">Clear Text</button>
+            </div>
+        </div>
+        <div class="detection-result">
+            <h4>Analysis Result</h4>
+            <div class="percentage">
+                <h2 id="percent">0%</h2>
+                <div class="bar-class">
+                    <div class="bar" id="percent-bar"></div>
+                </div>
+            </div>
+            <div class="details-group" id="details-group">
+                <div class="analysis-details">
+                    <h5>Analysis Details</h5>
+                    <h6>(Click to view reasons)</h6>
+                </div>
+                <h6 class="arrow-right">></h6>
+            </div>
+        </div>
+        <div class="view-reason" id="view-reason">
+            <h4>Analysis Details</h4>
+            <div class="result"></div>
+                <h6>Reasons</h6>
+                <ul id="list-reasons">
+                </ul>
+        </div>
+   </div> 
+<script src="script.js"></script>
+</body>
+</html>
